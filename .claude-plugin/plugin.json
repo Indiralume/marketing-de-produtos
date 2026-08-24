@@ -1,0 +1,21 @@
+{
+  "name": "marketing-de-produtos",
+  "version": "0.1.0",
+  "description": "Suíte completa de Product Marketing (PMM) em português: contexto compartilhado de produto, posicionamento e mensagem, pesquisa de clientes, análise ganho-perda, inteligência competitiva, precificação e pacotes, lançamentos e go-to-market, sales enablement, conteúdo de produto e métricas de PMM.",
+  "author": {
+    "name": "Time de Product Marketing"
+  },
+  "keywords": [
+    "product-marketing",
+    "pmm",
+    "posicionamento",
+    "go-to-market",
+    "lancamento",
+    "battlecard",
+    "enablement",
+    "precificacao",
+    "personas",
+    "win-loss"
+  ],
+  "license": "MIT"
+}
